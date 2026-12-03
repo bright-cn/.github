@@ -119,7 +119,7 @@ curl -X POST https://api.brightdata.com/request \
 
 ### Bright Data MCP：面向 AI 智能体的旗舰产品
 
-[![bright-cn/brightdata-mcp - GitHub](https://gh-card.dev/repos/bright-cn/brightdata-mcp.svg)](https://github.com/bright-cn/brightdata-mcp)
+[bright-cn/brightdata-mcp - GitHub](https://github.com/bright-cn/brightdata-mcp)
 
 一个 MCP 连接整个网络。在 Claude Code、Cursor、Codex 或任何兼容 MCP 的客户端中搜索、浏览、提取和解锁任何公共网站。
 
@@ -127,7 +127,7 @@ curl -X POST https://api.brightdata.com/request \
 
 ### Bright Data CLI：从终端获取网络数据
 
-[![bright-cn/cli - GitHub](https://gh-card.dev/repos/bright-cn/cli.svg)](https://github.com/bright-cn/cli)
+[bright-cn/cli - GitHub](https://github.com/bright-cn/cli)
 
 无需离开 shell，即可为编程智能体提供实时网络数据。原生适配 Claude Code、Codex 和 Gemini CLI。
 
@@ -135,7 +135,7 @@ curl -X POST https://api.brightdata.com/request \
 
 ### Bright Data 技能：面向支持技能的智能体的即插即用能力
 
-[![bright-cn/skills - GitHub](https://gh-card.dev/repos/bright-cn/skills.svg)](https://github.com/bright-cn/skills)
+[bright-cn/skills - GitHub](https://github.com/bright-cn/skills)
 
 预构建技能让任何支持技能的智能体生态系统无需编写集成代码即可使用 Bright Data。
 
@@ -143,7 +143,7 @@ curl -X POST https://api.brightdata.com/request \
 
 ### Python SDK：适用于每款产品的类型化客户端
 
-[![bright-cn/bright-data-sdk-python - GitHub](https://gh-card.dev/repos/bright-cn/bright-data-sdk-python.svg)](https://github.com/bright-cn/bright-data-sdk-python)
+[bright-cn/sdk-python - GitHub](https://github.com/bright-cn/sdk-python)
 
 同时支持异步和同步的 Python 客户端，涵盖网络解锁器、搜索引擎 API、浏览器 API 和数据集。
 
@@ -151,7 +151,7 @@ curl -X POST https://api.brightdata.com/request \
 
 ### Node.js SDK：面向 JavaScript 运行时的类型化客户端
 
-[![bright-cn/bright-data-sdk-js - GitHub](https://gh-card.dev/repos/bright-cn/bright-data-sdk-js.svg)](https://github.com/bright-cn/bright-data-sdk-js)
+[bright-cn/sdk-js - GitHub](https://github.com/bright-cn/sdk-js)
 
 提供一流的 TypeScript 类型支持，可在 Node、Bun 和 Deno 中运行。
 
@@ -159,7 +159,7 @@ curl -X POST https://api.brightdata.com/request \
 
 ### 快速开始模板：可直接运行的启动模板
 
-[![bright-cn/bright-data-quickstart-templates - GitHub](https://gh-card.dev/repos/bright-cn/bright-data-quickstart-templates.svg)](https://github.com/bright-cn/bright-data-quickstart-templates)
+[bright-cn/bright-data-quickstart-templates - GitHub](https://github.com/bright-cn/bright-data-quickstart-templates)
 
 覆盖 LangChain、LlamaIndex、CrewAI、Vercel AI SDK、n8n、Make 及现代智能体技术栈其他组件的生产就绪型样板。克隆、设置 API 密钥，即可发布。
 
